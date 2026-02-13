@@ -1,0 +1,1 @@
+def verificador_media(media):
